@@ -1,0 +1,45 @@
+```
+# Dependency directories
+vendor/
+node_modules/
+
+# Build and cache directories
+bootstrap/cache/
+storage/framework/cache/data/
+storage/framework/sessions/
+storage/framework/views/
+storage/logs/
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Temporary files
+*.tmp
+
+# PHP specific
+*.php~
+.php_cs.cache
+
+# Laravel specific
+!.env.example
+```
